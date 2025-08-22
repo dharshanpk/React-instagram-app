@@ -1,0 +1,124 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "john_doe",
+        "profilePic": "src/assets/john.png"
+      },
+      "imageUrl": "src/assets/posts/post1.png",
+      "caption": "Enjoying the beach vibes 🌊☀️",
+      "likes": 120,
+      "isLiked": false,
+      "createdAt": "2025-08-18T09:00:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "emma123",
+          "text": "Looks amazing 😍"
+        },
+        {
+          "id": 2,
+          "username": "travel_guru",
+          "text": "Where is this?"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma123",
+        "profilePic": "src/assets/ram.png"
+      },
+      "imageUrl": "src/assets/posts/post2.png",
+      "caption": "My morning coffee ☕✨",
+      "likes": 89,
+      "isLiked": true,
+      "createdAt": "2025-08-17T07:30:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "john_doe",
+          "text": "Need this rn 😅"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "travel_guru",
+        "profilePic": "src/assets/ken.png"
+      },
+      "imageUrl": "src/assets/posts/post3.png",
+      "caption": "Exploring the mountains 🏔️",
+      "likes": 230,
+      "isLiked": false,
+      "createdAt": "2025-08-15T16:45:00Z",
+      "comments": [
+        {
+          "id": 1,
+          "username": "emma123",
+          "text": "Breathtaking view! ❤️"
+        },
+        {
+          "id": 2,
+          "username": "john_doe",
+          "text": "Take me with you next time 😂"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "username": "dom",
+    "profilePic": "src/assets/john.png"
+  },
+  "suggestions": [
+    {
+      "username": "john_doe",
+      "profilePic": "src/assets/john.png",
+      "id": "101"
+    },
+    {
+      "username": "emma123",
+      "profilePic": "src/assets/ram.png",
+      "id": "102"
+    },
+    {
+      "username": "travel_guru",
+      "profilePic": "src/assets/ken.png",
+      "id": "103"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "username": "emma123",
+        "profilePic": "src/assets/john.png"
+      },
+      "imageUrl": "src/assets/posts/post1.png"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma123",
+        "profilePic": "src/assets/ram.png"
+      },
+      "imageUrl": "src/assets/posts/post2.png"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "travel_guru",
+        "profilePic": "src/assets/ken.png"
+      },
+      "imageUrl": "src/assets/posts/post3.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "102",
+      "username": "emma123"
+    }
+  ]
+}
